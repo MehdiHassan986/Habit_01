@@ -41,6 +41,21 @@
     <string name="module_settings">Settings</string>
     <string name="module_profile">Profile</string>
 
+    <!-- Habits Screen -->
+    <string name="habits_title">Daily Good Habits</string>
+    <string name="habit_1_title">💧 Drink 8 Glasses of Water</string>
+    <string name="habit_1_desc">Stay hydrated and energized throughout the day.</string>
+    <string name="habit_2_title">🧘 Morning Meditation</string>
+    <string name="habit_2_desc">10 minutes of mindfulness for a calm mindset.</string>
+    <string name="habit_3_title">🏃 30 Minutes Exercise</string>
+    <string name="habit_3_desc">Keep your body active with cardio or stretching.</string>
+    <string name="habit_4_title">📚 Read 10 Pages</string>
+    <string name="habit_4_desc">Expand your knowledge and build a reading routine.</string>
+    <string name="habit_5_title">🌙 Early Sleep Schedule</string>
+    <string name="habit_5_desc">Get 7-8 hours of quality rest for recovery.</string>
+    <string name="habit_6_title">🍏 Eat Fresh Fruits &amp; Veggies</string>
+    <string name="habit_6_desc">Maintain proper nutrition and healthy immunity.</string>
+
     <!-- Profile Screen -->
     <string name="profile_title">User Profile</string>
     <string name="profile_name_label">Name: John Doe</string>
